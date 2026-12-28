@@ -60,7 +60,7 @@ There are two assignments and a mini project. Details will be released on Canvas
 
 In Assignment 1 and the mini project, the model being tested is a small one that runs on your laptop. Any AI tool may help you build.
 
-Assignment 1 and the mini project each end with a **check-off**: five minutes in person, in which you run your work on a new input, make one small change, and explain one decision. Most of the mark for those two pieces comes from the check-off.
+Assignment 1 and the mini project each end with a **check-off**: five minutes, one-on-one with a TA, in which you run your work on a new input, make one small change, and explain one decision. The input is drawn at random, so each student gets a different one. Most of the mark for those two pieces comes from the check-off.
 
 ### Group Project (35%)
 
