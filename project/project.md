@@ -1,22 +1,64 @@
-## Final Project
+## Group Project
 
+The group project is 35% of your grade. In a group of 4 to 5, you build an agent, or redesign a workflow around one, for a real business problem. You evaluate it, and you defend it in person.
 
-As a significant portion of your grade, the Course Project provide you the chance to flex your newly acquired skills toward an application of your choosing. What is more, people from different background are encouraged to form a team. The detailed instructions and the guidelines for this course project could be found [here](BT5153_ProjectGuidelines_Grading Criteria.pdf).
+We look for whether you can stand behind what you built: the evidence that it works, the step you kept for a person, what the agent is allowed to touch, and an honest account of where it fails.
 
-#### IDEAS INSPRIATION
+Detailed guidelines and the grading rubric will be released on Canvas.
 
-You might look at recent deep learning publications from top-tier machine learning conferences and labs, as well as other resources below.
+#### Parts and Weights
 
-- [NeurIPS](https://neurips.cc/): Neural Information Processing Systems
-- [ICML](https://icml.cc/): International Conference on Machine Learning
-- [Analyzing CS trends from ICML and NIPS Research Papers](https://medium.com/@kakaoaireport/meta-analysis-on-6-163-papers-of-icml-nips-cbef530eaaf6)
-- [EMNLP](https://2020.emnlp.org/papers/main): Empirical Methods in Natural Language Processing
-- [ACL](http://www.acl2019.org/EN/index.xhtml): Association for Computational Linguistics
-- [Kaggle challenges](https://www.kaggle.com): An online machine learning competition website
-- [NLP+Twitter](https://github.com/aritter/twitter_nlp): Twitter NLP tools
-- [Chinese NLP tools](https://github.com/NLPchina/nlp-lang): NLP for Chinese text
-- [Analysis on 'F.R.I.E.N.D.S'](https://github.com/shilpibhattacharyya/Friends_Analysis)
-- [2019 Top Ten Open Source ML Projects](https://heartbeat.fritz.ai/2019s-top-open-source-machine-learning-projects-3cd082a02f78)
+| Part | Weight | Marked | When |
+| --- | --- | --- | --- |
+| Proposal | 3% | Group | Due Fri 26 Feb |
+| Demo day | 7% | Group | Fri 16 Apr, in class |
+| Written question | 15% | Individual | Fri 16 Apr, in class |
+| Final report | 10% | Group | Due Fri 30 Apr |
+
+Dates are provisional until confirmed on Canvas.
+
+#### Proposal
+
+One page, written as a specification with four headings:
+
+- **Intent**: the business problem, and who has it
+- **Desired outcome**: what will be different when the agent works
+- **Deliverable**: what you will show on demo day
+- **Constraints**: the data, tools and time you have, and what the agent must never do
+
+The proposal also names who owns which part of the project. Each member owns one:
+
+- the specification and the workflow
+- the tools and the data access
+- the test set and the results
+- the approvals and the limits on what the agent may touch
+- in a group of five, the failure analysis
+
+Owning a part means you answer for it. It does not mean the others may ignore it.
+
+#### Demo Day
+
+Demo day is the whole class session on 16 April. The running order and the time per group will be announced once groups are formed. Bring the agent running on your own laptop, a backup input, your test cases with their results, and the list of what the agent may touch.
+
+- **The demo.** Your group runs the agent live on a real input, then takes questions. We choose who answers, and any member can be asked about any part.
+- **The written question.** Every student answers a short question about their own group's project: alone, by hand, without devices. The question is the same for every group and is not announced in advance. This is the individual part of your project mark.
+
+#### Final Report
+
+Six pages at most. It must contain:
+
+1. The workflow before and after: who did what, and what the agent does now
+2. What the agent does, what it may touch, and where a person approves
+3. Your test cases and the results, over repeated runs
+4. Where it fails, with examples
+5. Your answers to the questions raised at your demo
+6. A note on which AI tools you used, and for what
+7. Who owned which part
+
+#### Where to Find a Problem
+
+- A workflow from your own job, internship or studies that is repeated, takes real time, and has a result you can check
+- Reports from previous years, listed below. From 2025 onwards many of them build agents
 
 #### How to get Data?
 
