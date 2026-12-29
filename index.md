@@ -45,17 +45,17 @@ Slides and exercises for each lecture are added to this site every week during t
 
 ## Assessment
 
-### In-class Quizzes (12%)
+### In-class Quizzes (10%)
 
 Short multiple-choice quizzes are held in class during the term. They are not announced in advance. Each quiz covers the lecture before it and is marked on your score. The questions are shown on the slides, and you submit your answers through an online form.
 
-### Individual Assignments (53%)
+### Individual Assignments (55%)
 
 There are two assignments and a mini project. Details will be released on Canvas.
 
 - **Credit**:
-  - Assignment 1, Steer and Equip (15%): make a small model do a set of tasks reliably, first through prompt design alone, then with a tool
-  - Assignment 2, Write it down (13%): turn a piece of your own work into a skill an agent can follow, and test it yourself
+  - Assignment 1, Steer and Equip (20%): make a small model do a set of tasks reliably, first through prompt design alone, then with a tool
+  - Assignment 2, Write it down (10%): turn a piece of your own work into a skill an agent can follow, and test it yourself
   - Mini Project, Evaluate (25%): measure an agent, find where it fails, and improve it once
 
 In Assignment 1 and the mini project, the model being tested is a small one that runs on your laptop. Any AI tool may help you build.

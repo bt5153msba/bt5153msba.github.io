@@ -30,7 +30,7 @@ Assignment 1 and the mini project each end with a check-off: five minutes, one-o
 
 ### In-class Quizzes
 
-Short multiple-choice quizzes are held in class during the term and are not announced in advance. Together they are worth 12% of the grade.
+Short multiple-choice quizzes are held in class during the term and are not announced in advance. Together they are worth 10% of the grade.
 
 * Each quiz covers the lecture before it.
 * Each quiz is marked on your score.
