@@ -19,7 +19,7 @@ Some practical points:
 
 ### Check-offs
 
-Assignment 1 and the mini project each end with a check-off: five minutes, one-on-one with a TA. You run your work on a new input, make one small change that we ask for, and explain one decision. The input is drawn at random, so each student gets a different one. Most of the mark for those two pieces comes from the check-off, and a submission without a check-off is incomplete. Slots are booked on Canvas. If you cannot attend any slot, email the TAs before the first one.
+Assignment 1 and the mini project each end with a check-off: ten minutes, one-on-one with a TA. You run your work on a new input, make one small change that we ask for, and explain one decision. The input is drawn at random, so each student gets a different one. Most of the mark for those two pieces comes from the check-off, and a submission without a check-off is incomplete. Slots are booked on Canvas. If you cannot attend any slot, email the TAs before the first one.
 
 ### Late Policy
 

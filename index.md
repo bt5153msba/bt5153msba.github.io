@@ -60,7 +60,7 @@ There are two assignments and a mini project. Details will be released on Canvas
 
 In Assignment 1 and the mini project, the model being tested is a small one that runs on your laptop. Any AI tool may help you build.
 
-Assignment 1 and the mini project each end with a **check-off**: five minutes, one-on-one with a TA, in which you run your work on a new input, make one small change, and explain one decision. The input is drawn at random, so each student gets a different one. Most of the mark for those two pieces comes from the check-off.
+Assignment 1 and the mini project each end with a **check-off**: ten minutes, one-on-one with a TA, in which you run your work on a new input, make one small change, and explain one decision. The input is drawn at random, so each student gets a different one. Most of the mark for those two pieces comes from the check-off.
 
 ### Group Project (35%)
 
@@ -90,8 +90,8 @@ Classes are on Fridays. Class venue: to be announced.
 | 19&nbsp;Mar | Lecture 8: Coding Agents: From Vibe Coding to Building Your Own Tools | Mini project out |
 | 26&nbsp;Mar | No class: Good Friday | Assignment 2 due (Thu 25&nbsp;Mar) |
 | 2&nbsp;Apr | Lecture 9: Evaluating Agents: How Do You Know It Is Right? |  |
-| 9&nbsp;Apr | Lecture 10: Trust: Guardrails, Security and Multi-Agent Systems | Mini project due (12 noon). Check-offs |
-| 16&nbsp;Apr | **Project demo day** | Group demo and written question |
+| 9&nbsp;Apr | Lecture 10: Trust: Guardrails, Security and Multi-Agent Systems | Mini project due (12 noon) |
+| 16&nbsp;Apr | **Project demo day** | Mini project check-offs earlier this week. Group demo and written question |
 | 23&nbsp;Apr | No class: reading week |  |
 | 30&nbsp;Apr | No class: exam period | Project final report due |
 
